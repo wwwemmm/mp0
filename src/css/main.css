@@ -1,1 +1,36 @@
-/* Your CSS here. */
+.outer {
+    height: 600px;
+    width: 800px;
+    background: brown;
+    margin: 30px auto;
+}
+img {
+    display: block;
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    padding: 20px;
+}
+h1 {
+    text-align: center;
+    color: white;
+}
+
+h3 {
+    text-align: center;
+    color: white;
+    font-style: italic;
+}
+
+a {
+    display: block;
+    text-align: center;
+}
+
+p {
+    text-align: left;
+    color: white;
+    margin: 20px;
+    padding: 5px;
+}
+
